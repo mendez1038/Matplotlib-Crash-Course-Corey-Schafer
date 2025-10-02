@@ -1,0 +1,26 @@
+McLaren - rgb(244, 118, 0) - #f47600 
+Ferrari - rgb(237, 17, 49) - #ed1131
+Mercedes - rgb(0, 215, 182) - #00d7b6
+Red Bull - rgb(71, 129, 215) - #4781d7
+Williams - rgb(24, 104, 219) - #1868db
+Aston Martin - rgb(34, 153, 113) - #229971
+Racing Bulls - rgb(108, 152, 255) - #6c98ff
+Kick Sauber - rgb(1, 192, 14) - #01c00e
+Haas - rgb(156, 159, 162) - #9c9fa2
+Alpine - rgb(0, 161, 232) - #00a1e8
+
+
+----------------------------------------------------------------------
+
+
+Aprilia - #000000
+BK8 Gresini - #95B0E7
+Ducati Lenovo - #CB1517
+Honda HRC Castrol - #E8112C
+LCR Honda - #FFFFFF
+Monster Energy Yamaha - #0c1c8c
+VR46 - #d4fe01
+Pramac Racing - #8C50B9
+Red Bull KTM Factory - #F26522
+Red Bull KTM Tech3 - #E35D24 
+Trackhouse -  #0086d6
